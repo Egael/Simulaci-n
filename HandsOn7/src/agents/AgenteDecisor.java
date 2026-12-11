@@ -72,10 +72,7 @@ public class AgenteDecisor extends Agent {
 
             Map<String, String> parsed = parseKeyValuePairs(payload);
             String targetAgent;
-
-            // REGLA DE INFERENCIA (Sin realizar cálculos):
-            // Detecta vectores X/X1 e Y -> AgentePredictivo
-            // Detecta ensayos N sin serie Y -> AgenteEstocastico
+            
             if (parsed.containsKey("Y") && (parsed.containsKey("X") || parsed.containsKey("X1"))) {
                 targetAgent = "predictivo";
                 System.out.println("[AgenteDecisor] Inferencia: Vectores X e Y detectados -> Delegando a AgentePredictivo.");
