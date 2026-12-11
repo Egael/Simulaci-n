@@ -1,6 +1,6 @@
 public class DataPoint {
-    private final double x; // Variable independiente: Advertising
-    private final double y; // Variable dependiente: Sales
+    private final double x;
+    private final double y; 
 
     public DataPoint(double x, double y) {
         this.x = x;
