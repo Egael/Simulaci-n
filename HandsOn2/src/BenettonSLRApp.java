@@ -3,7 +3,7 @@ import java.util.List;
 
 public class BenettonSLRApp {
     public static void main(String[] args) {
-        // Carga del DataSet del Caso Benetton (x = Advertising, y = Sales)
+        
         List<DataPoint> benettonDataset = new ArrayList<>();
         benettonDataset.add(new DataPoint(23, 651));
         benettonDataset.add(new DataPoint(26, 762));
@@ -26,7 +26,6 @@ public class BenettonSLRApp {
         System.out.println("Modelo Predictivo:   " + model.getEquation());
         System.out.println("----------------------------------------------------");
 
-        // Pruebas de predicción con nuevos valores de inversión en publicidad
         double[] testAdvertisingValues = {20.0, 40.0, 60.0};
         System.out.println("Predicciones de Ventas (Sales):");
         for (double adSpend : testAdvertisingValues) {
